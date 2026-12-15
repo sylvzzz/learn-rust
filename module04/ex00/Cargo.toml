@@ -1,0 +1,7 @@
+[package]
+name = "m04_ex00"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true

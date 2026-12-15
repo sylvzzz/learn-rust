@@ -1,0 +1,7 @@
+[package]
+name = "m03_ex01"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
