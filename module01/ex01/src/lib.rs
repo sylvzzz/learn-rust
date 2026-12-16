@@ -2,7 +2,15 @@
 
 /// Sum without overflow.
 pub fn sum(values: &[i32]) -> i64 {
-    todo!()
+    let mut total: i64 = 0;
+
+    for &i in values {
+        total = total
+            .checked_add(i64::from(i))
+            .expect("overflowed");
+        // checked add devolve none 
+    }
+    return total;
 }
 
 /// Pushes `x` two times.
