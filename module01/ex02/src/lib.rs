@@ -2,7 +2,9 @@
 
 /// First whitespace-separated word, or "".
 pub fn first_word(s: &str) -> &str {
-    todo!()
+    // split_whitespace skips lrepeated spaces and yields &str views into s (no copy)
+    // next() returns an Option: Some(word), or None if s is empty/only spaces ""
+    s.split_whitespace().next().unwrap_or("")
 }
 
 /// Splits a command line into (verb, rest).
